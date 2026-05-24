@@ -1,0 +1,1434 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Déroulé pédagogique — Cours PowerShell Intermédiaire TSSR · MODE 83 Draguignan · 4 jours de formation · Lundis 8, 15, 22 et 29 Juin">
+  <meta name="author" content="MODE 83 — Jean-Claude Lugo · Formation TSSR Draguignan">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#2a3260">
+  <meta name="keywords" content="PowerShell, TSSR, déroulé pédagogique, MODE 83, Draguignan, formation, technicien systèmes réseaux">
+  <meta property="og:title" content="Déroulé Pédagogique — PowerShell Intermédiaire TSSR · MODE 83">
+  <meta property="og:description" content="Plan de formation sur 4 jours pour le module PowerShell Intermédiaire du Titre Professionnel TSSR — MODE 83 Draguignan.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+
+  
+
+  <!-- Bootstrap 5.3.0 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Montserrat:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+
+  <!-- Favicon principal -->
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+
+  <!-- Version haute résolution -->
+  <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192x192.png">
+
+  <!-- Option WebP moderne -->
+  <link rel="icon" type="image/webp" href="images/favicon-400x400.webp">
+
+  <!-- Compatibilité Apple -->
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+
+
+  <title>Déroulé cours · PowerShell intermédiaire TSSR · MODE 83</title>
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <style>
+    
+  </style>
+</head>
+
+<body>
+  <!-- Skip link accessibilité -->
+  <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+  <!-- Read progress bar -->
+  <div id="readProgress" role="progressbar" aria-label="Progression de lecture" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+
+  <!-- ═══════════════════════════════════════════
+       HEADER
+  ═══════════════════════════════════════════ -->
+  <header class="site-header" role="banner">
+    <nav class="navbar navbar-expand-lg py-2" role="navigation" aria-label="Navigation principale">
+      <div class="container">
+        <a class="navbar-brand-custom" href="#top" aria-label="Déroulé pédagogique PowerShell TSSR — MODE 83">
+          <span class="brand-icon" aria-hidden="true"><i class="bi bi-map-fill"></i></span>
+          <span>Déroulé <span class="brand-gold">cours</span> PowerShell</span>
+        </a>
+
+        <div class="d-flex align-items-center gap-3 ms-auto">
+          <div class="header-stats d-none d-sm-flex">
+            <span id="headerStat" class="stat-badge" aria-live="polite" aria-atomic="true">0 / 0 réalisé</span>
+          </div>
+          <button class="theme-toggle" id="themeToggle" aria-label="Basculer entre mode sombre et mode clair" title="Changer de thème">
+            <i class="bi bi-moon-stars-fill" id="themeIcon" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <!-- ═══ DATE & HEURE EN TEMPS RÉEL ═══ -->
+        <div class="datetime-pill ms-lg-2 me-lg-1"
+             id="datetimePill"
+             role="timer"
+             aria-live="off"
+             aria-label="Date et heure actuelles"
+             title="Date et heure locales">
+          <span class="dt-icon" aria-hidden="true">🗓️</span>
+          <span id="datetimeDate">…</span>
+          <span aria-hidden="true">·</span>
+          <span id="datetimeClock">--:--:--</span>
+        </div>
+        <!-- ═══ DATE & HEURE EN TEMPS RÉEL ═══ -->
+
+
+        <!-- ═══ MÉTÉO TEMPS RÉEL ═══ -->
+        <div class="weather-pill ms-lg-2 me-lg-1"
+               id="weatherPill"
+               role="status"
+               aria-live="polite"
+               aria-atomic="true"
+               aria-label="Chargement de la météo…"
+               title="Localisation en cours…">
+            <span class="weather-icon" id="weatherIcon" aria-hidden="true">🌡️</span>
+            <span class="weather-temp"     id="weatherTemp">--°</span>
+            <span class="weather-city"     id="weatherCity">Localisation…</span>
+            <span class="weather-live-dot" id="weatherLiveDot" aria-hidden="true"></span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ═══════════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════════ -->
+ 
+<section class="page-hero" id="top" role="region" aria-labelledby="hero-title">
+
+  <!-- Effets lumineux arrière-plan -->
+  <div class="hero-glow hero-glow-1"></div>
+  <div class="hero-glow hero-glow-2"></div>
+
+  <div class="container">
+
+    <!-- Conteneur FLEX responsive -->
+    <div class="hero-flex">
+
+      <!-- ═══════════════════════════════
+           COLONNE TEXTE
+      ═══════════════════════════════ -->
+      <div class="hero-content">
+
+        <div class="hero-badge" aria-hidden="true">
+          <i class="bi bi-gear-wide-connected"></i>
+          Formation PowerShell MODE 83 · TSSR · Draguignan
+        </div>
+
+        <h1 id="hero-title">
+          PowerShell <span>intermédiaire</span><br>
+          Déroulé du cours et plan de formation
+        </h1>
+
+        <p class="subtitle">
+          Plan de formation sur <strong>4 journées</strong> —
+          Lundis 8, 15, 22 et 29 Juin<br>
+          Cochez chaque item au fur et à mesure de votre progression.
+        </p>
+
+        <div class="hero-meta-grid"
+             role="list"
+             aria-label="Informations générales de la formation">
+
+          <div class="hero-meta-item" role="listitem">
+            <i class="bi bi-calendar-check-fill"></i>
+            4 lundis · Juin <script>document.write(new Date().getFullYear())</script></span>
+          </div>
+
+          <div class="hero-meta-item" role="listitem">
+            <i class="bi bi-clock-fill"></i>
+            8h45 – 16h30
+          </div>
+
+          <div class="hero-meta-item" role="listitem">
+            <i class="bi bi-book-half"></i>
+            9 modules · 8 exercices · 1 projet
+          </div>
+
+          <div class="hero-meta-item" role="listitem">
+            <i class="bi bi-geo-alt-fill"></i>
+            MODE 83 · Draguignan
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ═══════════════════════════════
+           IMAGE HERO
+      ═══════════════════════════════ -->
+      <div class="hero-image-wrapper">
+
+        <!-- Anneau lumineux animé -->
+        <div class="hero-ring"></div>
+
+        <!-- Particules -->
+        <span class="hero-particle particle-1"></span>
+        <span class="hero-particle particle-2"></span>
+        <span class="hero-particle particle-3"></span>
+
+        <!-- Image -->
+        <img
+          src="images/favicon-400x400.webp"
+          alt="Déroulé pédagogique PowerShell intermédiaire TSSR MODE 83"
+          class="hero-image"
+          width="400"
+          height="400"
+        >
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- ═══════════════════════════════════════════
+       MAIN
+  ═══════════════════════════════════════════ -->
+  <main id="main-content" role="main">
+    <div class="container py-4">
+
+      <!-- Global Progress -->
+      <section class="global-progress-section fade-in" aria-labelledby="progress-title">
+        <h2 id="progress-title"><i class="bi bi-bar-chart-fill me-2" aria-hidden="true"></i>Progression globale de votre formation</h2>
+        <div class="progress-bar-wrap" role="progressbar" aria-labelledby="progress-title" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" id="globalProgressBar">
+          <div class="progress-bar-fill" id="globalFill" style="width:0%"></div>
+        </div>
+        <div class="progress-label">
+          <span><span id="globalDone">0</span> activité(s) réalisée(s) sur <span id="globalTotal">0</span></span>
+          <span><span id="globalPercent">0</span> %</span>
+        </div>
+      </section>
+
+      <!-- Légende -->
+      <section class="legend-section" aria-labelledby="legend-title">
+        <h2 id="legend-title"><i class="bi bi-info-circle me-2" aria-hidden="true"></i>Légende</h2>
+        <div class="legend-grid" role="list">
+          <div class="legend-item" role="listitem"><span class="task-tag tag-theory"><i class="bi bi-book" aria-hidden="true"></i> Théorie</span> Apport de connaissances</div> 
+          <div class="legend-item" role="listitem"><span class="task-tag tag-demo"><i class="bi bi-display" aria-hidden="true"></i> Démo</span> Démonstration formateur</div>
+          <div class="legend-item" role="listitem"><span class="task-tag tag-tp"><i class="bi bi-terminal" aria-hidden="true"></i> TP</span> Travaux pratiques</div>
+          <div class="legend-item" role="listitem"><span class="task-tag tag-projet"><i class="bi bi-code-slash" aria-hidden="true"></i> Projet</span> Projet intégré</div>
+          <div class="legend-item" role="listitem"><span class="task-tag tag-eval"><i class="bi bi-clipboard-check" aria-hidden="true"></i> Éval</span> Évaluation / Bilan</div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════
+           JOUR 1 — 8 JUIN
+      ═══════════════════════ -->
+      <section class="day-section fade-in" aria-labelledby="jour1-title" data-day="1">
+        <div class="day-header">
+          <div class="day-number" aria-hidden="true">01</div>
+          <div class="day-info">
+            <h2 class="day-date" id="jour1-title">
+              <i class="bi bi-calendar3 me-2" aria-hidden="true"></i>Lundi 8 Juin <script>document.write(new Date().getFullYear())</script></span>
+            </h2>
+            <p class="day-subtitle">Introduction · Fondamentaux · Système de fichiers · Réseau</p>
+          </div>
+          <div class="day-progress-pill" id="day1-pill" aria-live="polite" aria-atomic="true">0 / 0</div>
+        </div>
+
+        <div class="day-body">
+          <div class="day-actions">
+            <button class="btn-check-all-day" onclick="checkAllDay(1)" aria-label="Cocher toutes les activités du jour 1">
+              <i class="bi bi-check2-all" aria-hidden="true"></i> Tout cocher
+            </button>
+            <button class="btn-reset-day" onclick="resetDay(1)" aria-label="Réinitialiser toutes les activités du jour 1">
+              <i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i> Réinitialiser
+            </button>
+          </div>
+
+          <!-- 8h45 - 10h30 -->
+          <div class="time-block" role="region" aria-label="Créneau 8h45 - 10h30">
+            <div class="time-block-header">
+              <span class="time-slot">8h45</span>
+              <span aria-hidden="true">→</span>
+              <span class="time-slot">10h30</span>
+              <span class="time-block-title">Introduction au module & fondamentaux du pipeline</span>
+              <span class="time-duration">1h45</span>
+            </div>
+            <ul class="task-list" role="list" aria-label="Activités de 8h45 à 10h30">
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="1" onclick="toggleTask(this)" aria-label="Accueil des stagiaires, tour de table, recueil des attentes">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Accueil des stagiaires</span> <br>
+                    <span class="task-desc">Tour de table, recueil des attentes, rappel des prérequis du module débutant</span>
+                    <span class="task-tag tag-eval"><i class="bi bi-clipboard-check" aria-hidden="true"></i> Éval</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="1" onclick="toggleTask(this)" aria-label="Présentation des objectifs et du plan des 4 jours">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Présentation des objectifs et du plan des 4 jours</span> <br>
+                    <span class="module-label"><i class="bi bi-bookmark-fill" aria-hidden="true"></i> Module 01</span>
+                    <span class="task-desc"> — De débutant à technicien confirmé · Réalité du terrain TSSR · Objectifs avancés</span>
+                    <span class="task-tag tag-theory"><i class="bi bi-book" aria-hidden="true"></i> Théorie</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="1" onclick="toggleTask(this)" aria-label="Module 02 — Pipeline avancé PowerShell">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="module-label"><i class="bi bi-bookmark-fill" aria-hidden="true"></i> Module 02</span>
+                    <span class="task-title">Le pipeline avancé PowerShell</span>
+                    <span class="task-desc">Pipeline : <br> bien plus qu'une suite de commandes · ForEach-Object et Select-Object en profondeur · Chaîner les transformations d'objets</span> <br>
+                    <span class="task-tag tag-theory"><i class="bi bi-book" aria-hidden="true"></i> Théorie</span>
+                    <span class="task-tag tag-demo"><i class="bi bi-display" aria-hidden="true"></i> Démo</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="1" onclick="toggleTask(this)" aria-label="Where-Object — filtrage avec précision">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Where-Object — Filtrer avec précision</span> <br>
+                    <span class="task-desc">Syntaxe scriptblock vs simplifiée · Opérateurs de comparaison (-eq, -gt, -like, -match) · Exercices sur processus et services</span> <br>
+                    <span class="task-tag tag-theory"><i class="bi bi-book" aria-hidden="true"></i> Théorie</span>
+                    <span class="task-tag tag-tp"><i class="bi bi-terminal" aria-hidden="true"></i> TP</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="1" onclick="toggleTask(this)" aria-label="PSCustomObject — créer ses propres objets">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">PSCustomObject — Créer ses propres objets</span> <br>
+                    <span class="task-desc">Construire des objets personnalisés · Ajouter des propriétés calculées · Export vers CSV et JSON</span> <br>
+                    <span class="task-tag tag-theory"><i class="bi bi-book" aria-hidden="true"></i> Théorie</span>
+                    <span class="task-tag tag-demo"><i class="bi bi-display" aria-hidden="true"></i> Démo</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="1" onclick="toggleTask(this)" aria-label="Cmdlets de mise en forme Format-Table, Format-List, Out-File">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Cmdlets de mise en forme</span> <br>
+                    <span class="task-desc">Format-Table, Format-List, Out-File, Out-GridView · Choisir le bon outil pour chaque usage</span> <br>
+                    <span class="task-tag tag-theory"><i class="bi bi-book" aria-hidden="true"></i> Théorie</span>
+                    <span class="task-tag tag-demo"><i class="bi bi-display" aria-hidden="true"></i> Démo</span>
+                    <span class="task-tag tag-tp"><i class="bi bi-terminal" aria-hidden="true"></i> TP</span>
+                  </span>
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- PAUSE 10h30-10h45 -->
+          <div class="pause-block" role="separator" aria-label="Pause de 10h30 à 10h45">
+            <span class="pause-icon" aria-hidden="true"><i class="bi bi-cup-hot-fill"></i></span>
+            <span class="pause-time">10h30 – 10h45</span>
+            <span class="pause-label">· Pause café (15 min)</span>
+          </div>
+
+          <!-- 10h45 - 12h00 -->
+          <div class="time-block" role="region" aria-label="Créneau 10h45 - 12h00">
+            <div class="time-block-header">
+              <span class="time-slot">10h45</span>
+              <span aria-hidden="true">→</span>
+              <span class="time-slot">12h00</span>
+              <span class="time-block-title">Module 03 — Fichiers, logs & automatisation système</span>
+              <span class="time-duration">1h15</span>
+            </div>
+            <ul class="task-list" role="list" aria-label="Activités de 10h45 à 12h00">
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="1" onclick="toggleTask(this)" aria-label="Module 03 — Gestion avancée des fichiers et dossiers">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="module-label"><i class="bi bi-bookmark-fill" aria-hidden="true"></i> Module 03</span>
+                    <span class="task-title">Gestion avancée des fichiers et dossiers</span> <br>
+                    <span class="task-desc">Get-ChildItem récursif · Filter et Exclude · Copy-Item, Move-Item, Remove-Item avec confirmation · Test-Path et gestion des erreurs</span>
+                    <span class="task-tag tag-theory"><i class="bi bi-book" aria-hidden="true"></i> Théorie</span>
+                    <span class="task-tag tag-demo"><i class="bi bi-display" aria-hidden="true"></i> Démo</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="1" onclick="toggleTask(this)" aria-label="Lecture et analyse des journaux d'événements Windows">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Lecture et analyse des journaux d'événements Windows</span> <br>
+                    <span class="task-desc">Get-EventLog vs Get-WinEvent · Filtrer par niveau (Error, Warning, Information) · Export des logs critiques en CSV</span> <br>
+                    <span class="task-tag tag-theory"><i class="bi bi-book" aria-hidden="true"></i> Théorie</span>
+                    <span class="task-tag tag-tp"><i class="bi bi-terminal" aria-hidden="true"></i> TP</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="1" onclick="toggleTask(this)" aria-label="Automatisation système — planification et nettoyage">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Automatisation système — Planification et nettoyage</span> <br>
+                    <span class="task-desc">Scripts de nettoyage de fichiers temporaires · Archivage automatique · Surveillance d'espace disque avec alertes</span> <br>
+                    <span class="task-tag tag-tp"><i class="bi bi-terminal" aria-hidden="true"></i> TP</span>
+                  </span>
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- PAUSE 12h-13h -->
+          <div class="pause-block" role="separator" aria-label="Pause déjeuner de 12h00 à 13h00">
+            <span class="pause-icon" aria-hidden="true"><i class="bi bi-egg-fried"></i></span>
+            <span class="pause-time">12h00 – 13h00</span>
+            <span class="pause-label">· Pause déjeuner (1h)</span>
+          </div>
+
+          <!-- 13h00 - 14h30 -->
+          <div class="time-block" role="region" aria-label="Créneau 13h00 - 14h30">
+            <div class="time-block-header">
+              <span class="time-slot">13h00</span>
+              <span aria-hidden="true">→</span>
+              <span class="time-slot">14h30</span>
+              <span class="time-block-title">Module 04 — Diagnostic réseau avancé</span>
+              <span class="time-duration">1h30</span>
+            </div>
+            <ul class="task-list" role="list" aria-label="Activités de 13h00 à 14h30">
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="1" onclick="toggleTask(this)" aria-label="Module 04 — Tests multi-cibles automatisés">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="module-label"><i class="bi bi-bookmark-fill" aria-hidden="true"></i> Module 04</span>
+                    <span class="task-title">Tests multi-cibles automatisés</span> <br>
+                    <span class="task-desc">Test-Connection avec boucle · Ping de masse sur une liste d'hôtes · Génération de rapport de disponibilité réseau</span> <br>
+                    <span class="task-tag tag-theory"><i class="bi bi-book" aria-hidden="true"></i> Théorie</span>
+                    <span class="task-tag tag-demo"><i class="bi bi-display" aria-hidden="true"></i> Démo</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="1" onclick="toggleTask(this)" aria-label="Analyse de la configuration réseau complète">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Analyse de la configuration réseau complète</span> <br>
+                    <span class="task-desc">Get-NetAdapter, Get-NetIPAddress, Get-DnsClientServerAddress · Identifier les interfaces actives et leur état</span> <br>
+                    <span class="task-tag tag-theory"><i class="bi bi-book" aria-hidden="true"></i> Théorie</span>
+                    <span class="task-tag tag-tp"><i class="bi bi-terminal" aria-hidden="true"></i> TP</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="1" onclick="toggleTask(this)" aria-label="Surveillance réseau et export des résultats">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Surveillance réseau et export des résultats</span> <br>
+                    <span class="task-desc">Test-NetConnection sur plusieurs ports · Vérification de connectivité Internet · Export CSV des résultats de tests</span> <br>
+                    <span class="task-tag tag-tp"><i class="bi bi-terminal" aria-hidden="true"></i> TP</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="1" onclick="toggleTask(this)" aria-label="Tableau récapitulatif des cmdlets réseau avancées">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Révision — Tableau des cmdlets réseau avancées</span> <br>
+                    <span class="task-desc">Quiz collectif sur les cmdlets réseau · Questions-réponses · Identification des cas d'usage professionnels</span> <br>
+                    <span class="task-tag tag-eval"><i class="bi bi-clipboard-check" aria-hidden="true"></i> Éval</span>
+                  </span>
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- PAUSE 14h30-14h40 -->
+          <div class="pause-block" role="separator" aria-label="Pause de 14h30 à 14h40">
+            <span class="pause-icon" aria-hidden="true"><i class="bi bi-arrow-clockwise"></i></span>
+            <span class="pause-time">14h30 – 14h40</span>
+            <span class="pause-label">· Pause courte (10 min)</span>
+          </div>
+
+          <!-- 14h40 - 15h30 -->
+          <div class="time-block" role="region" aria-label="Créneau 14h40 - 15h30">
+            <div class="time-block-header">
+              <span class="time-slot">14h40</span>
+              <span aria-hidden="true">→</span>
+              <span class="time-slot">15h30</span>
+              <span class="time-block-title">TP Intégré Jour 1 — Pipeline, fichiers et réseau</span>
+              <span class="time-duration">50 min</span>
+            </div>
+            <ul class="task-list" role="list" aria-label="Activités de 14h40 à 15h30">
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="1" onclick="toggleTask(this)" aria-label="TP intégré — Inventaire système combiné">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">TP intégré — Inventaire système combiné</span> <br>
+                    <span class="task-desc">Script combinant pipeline avancé + gestion de fichiers + tests réseau · Production d'un rapport CSV complet de la machine</span> <br>
+                    <span class="task-tag tag-tp"><i class="bi bi-terminal" aria-hidden="true"></i> TP</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="1" onclick="toggleTask(this)" aria-label="Correction guidée et bonnes pratiques">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Correction guidée et bonnes pratiques</span> <br>
+                    <span class="task-desc">Revue collective du code · Points bloquants · Conseils de lisibilité et d'organisation du code</span> <br>
+                    <span class="task-tag tag-demo"><i class="bi bi-display" aria-hidden="true"></i> Démo</span>
+                  </span>
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- PAUSE 15h30-15h40 -->
+          <div class="pause-block" role="separator" aria-label="Pause de 15h30 à 15h40">
+            <span class="pause-icon" aria-hidden="true"><i class="bi bi-arrow-clockwise"></i></span>
+            <span class="pause-time">15h30 – 15h40</span>
+            <span class="pause-label">· Pause courte (10 min)</span>
+          </div>
+
+          <!-- 15h40 - 16h30 -->
+          <div class="time-block" role="region" aria-label="Créneau 15h40 - 16h30">
+            <div class="time-block-header">
+              <span class="time-slot">15h40</span>
+              <span aria-hidden="true">→</span>
+              <span class="time-slot">16h30</span>
+              <span class="time-block-title">Bilan Jour 1 & préparation Jour 2</span>
+              <span class="time-duration">50 min</span>
+            </div>
+            <ul class="task-list" role="list" aria-label="Activités de 15h40 à 16h30">
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="1" onclick="toggleTask(this)" aria-label="Quiz de consolidation Jour 1">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Quiz de consolidation — Modules 01 à 04</span> <br>
+                    <span class="task-desc">10 questions sur pipeline, PSCustomObject, gestion de fichiers et réseau · Correction collective immédiate</span> <br>
+                    <span class="task-tag tag-eval"><i class="bi bi-clipboard-check" aria-hidden="true"></i> Éval</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="1" onclick="toggleTask(this)" aria-label="Questions ouvertes et point de compréhension">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Questions ouvertes et point de compréhension</span> <br>
+                    <span class="task-desc">Clarification des points complexes · Retour d'expérience des stagiaires · Encouragements et perspectives pour Jour 2</span> <br>
+                    <span class="task-tag tag-eval"><i class="bi bi-clipboard-check" aria-hidden="true"></i> Éval</span>
+                  </span>
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════
+           JOUR 2 — 15 JUIN
+      ═══════════════════════ -->
+      <section class="day-section fade-in" aria-labelledby="jour2-title" data-day="2">
+        <div class="day-header">
+          <div class="day-number" aria-hidden="true">02</div>
+          <div class="day-info">
+            <h2 class="day-date" id="jour2-title">
+              <i class="bi bi-calendar3 me-2" aria-hidden="true"></i>Lundi 15 Juin <script>document.write(new Date().getFullYear())</script>
+            </h2>
+            <p class="day-subtitle">Fonctions · Gestion d'erreurs · Cas concrets métier TSSR · Exercices 1 à 4</p>
+          </div>
+          <div class="day-progress-pill" id="day2-pill" aria-live="polite" aria-atomic="true">0 / 0</div>
+        </div>
+
+        <div class="day-body">
+          <div class="day-actions">
+            <button class="btn-check-all-day" onclick="checkAllDay(2)" aria-label="Cocher toutes les activités du jour 2">
+              <i class="bi bi-check2-all" aria-hidden="true"></i> Tout cocher
+            </button>
+            <button class="btn-reset-day" onclick="resetDay(2)" aria-label="Réinitialiser toutes les activités du jour 2">
+              <i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i> Réinitialiser
+            </button>
+          </div>
+
+          <!-- 8h45 - 10h30 -->
+          <div class="time-block" role="region" aria-label="Créneau 8h45 - 10h30">
+            <div class="time-block-header">
+              <span class="time-slot">8h45</span>
+              <span aria-hidden="true">→</span>
+              <span class="time-slot">10h30</span>
+              <span class="time-block-title">Module 05 — Fonctions & paramètres avancés</span>
+              <span class="time-duration">1h45</span>
+            </div>
+            <ul class="task-list" role="list" aria-label="Activités de 8h45 à 10h30">
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="2" onclick="toggleTask(this)" aria-label="Rappel Jour 1 — Questions et révisions rapides">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Rappel Jour 1 — Questions et révisions rapides</span> <br>
+                    <span class="task-desc">Retour sur les points difficiles · 3 questions flash sur le pipeline et les objets PowerShell</span> <br>
+                    <span class="task-tag tag-eval"><i class="bi bi-clipboard-check" aria-hidden="true"></i> Éval</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="2" onclick="toggleTask(this)" aria-label="Module 05 — Fonctions PowerShell — structure et syntaxe">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="module-label"><i class="bi bi-bookmark-fill" aria-hidden="true"></i> Module 05</span>
+                    <span class="task-title">Fonctions PowerShell — Structure et syntaxe</span> <br>
+                    <span class="task-desc">function, param, return · Portée des variables · Fonctions simples vs avancées (CmdletBinding) · Documentation inline</span> <br>
+                    <span class="task-tag tag-theory"><i class="bi bi-book" aria-hidden="true"></i> Théorie</span>
+                    <span class="task-tag tag-demo"><i class="bi bi-display" aria-hidden="true"></i> Démo</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="2" onclick="toggleTask(this)" aria-label="Blocs param avancés — ValidateSet, Mandatory, Position">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Blocs param avancés</span> <br>
+                    <span class="task-desc">ValidateSet, Mandatory, DefaultValue, Position · Paramètres typés · Aide automatique avec Get-Help sur ses propres fonctions</span> <br>
+                    <span class="task-tag tag-theory"><i class="bi bi-book" aria-hidden="true"></i> Théorie</span>
+                    <span class="task-tag tag-tp"><i class="bi bi-terminal" aria-hidden="true"></i> TP</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="2" onclick="toggleTask(this)" aria-label="Gestion des erreurs — try, catch, finally, ErrorAction">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Gestion des erreurs — try / catch / finally</span> <br>
+                    <span class="task-desc">$ErrorActionPreference · -ErrorAction Stop/SilentlyContinue · Write-Error vs Throw · $_ dans le bloc catch · Logs d'erreurs structurés</span> <br>
+                    <span class="task-tag tag-theory"><i class="bi bi-book" aria-hidden="true"></i> Théorie</span>
+                    <span class="task-tag tag-demo"><i class="bi bi-display" aria-hidden="true"></i> Démo</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="2" onclick="toggleTask(this)" aria-label="TP — Écrire une fonction robuste avec gestion d'erreurs">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">TP — Écrire une fonction robuste avec gestion d'erreurs</span> <br>
+                    <span class="task-desc">Créer une fonction Get-MachineInfo avec paramètres validés, try/catch et export CSV en cas de succès</span> <br>
+                    <span class="task-tag tag-tp"><i class="bi bi-terminal" aria-hidden="true"></i> TP</span>
+                  </span>
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- PAUSE 10h30-10h45 -->
+          <div class="pause-block" role="separator" aria-label="Pause de 10h30 à 10h45">
+            <span class="pause-icon" aria-hidden="true"><i class="bi bi-cup-hot-fill"></i></span>
+            <span class="pause-time">10h30 – 10h45</span>
+            <span class="pause-label">· Pause café (15 min)</span>
+          </div>
+
+          <!-- 10h45 - 12h00 -->
+          <div class="time-block" role="region" aria-label="Créneau 10h45 - 12h00">
+            <div class="time-block-header">
+              <span class="time-slot">10h45</span>
+              <span aria-hidden="true">→</span>
+              <span class="time-slot">12h00</span>
+              <span class="time-block-title">Module 06 — Cas concrets métier TSSR Windows 10/11</span>
+              <span class="time-duration">1h15</span>
+            </div>
+            <ul class="task-list" role="list" aria-label="Activités de 10h45 à 12h00">
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="2" onclick="toggleTask(this)" aria-label="Module 06 — Audit complet d'une machine Windows">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="module-label"><i class="bi bi-bookmark-fill" aria-hidden="true"></i> Module 06</span>
+                    <span class="task-title">Audit complet d'une machine Windows</span> <br>
+                    <span class="task-desc">Get-ComputerInfo · Espace disque, RAM, OS, uptime · Script d'audit exportant un rapport HTML lisible par la direction</span> <br>
+                    <span class="task-tag tag-theory"><i class="bi bi-book" aria-hidden="true"></i> Théorie</span>
+                    <span class="task-tag tag-demo"><i class="bi bi-display" aria-hidden="true"></i> Démo</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="2" onclick="toggleTask(this)" aria-label="Vérification des services critiques Windows">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Vérification des services critiques Windows</span> <br>
+                    <span class="task-desc">Get-Service avec filtres · Services en erreur ou arrêtés · Relance automatique · Notification par fichier log horodaté</span> <br>
+                    <span class="task-tag tag-theory"><i class="bi bi-book" aria-hidden="true"></i> Théorie</span>
+                    <span class="task-tag tag-tp"><i class="bi bi-terminal" aria-hidden="true"></i> TP</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="2" onclick="toggleTask(this)" aria-label="Exécution de tâches en arrière-plan avec Start-Job">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Exécution en arrière-plan avec Start-Job</span> <br>
+                    <span class="task-desc">Start-Job, Get-Job, Wait-Job, Receive-Job, Remove-Job · Cas d'usage : collecte de données en parallèle sur plusieurs machines</span> <br>
+                    <span class="task-tag tag-theory"><i class="bi bi-book" aria-hidden="true"></i> Théorie</span>
+                    <span class="task-tag tag-demo"><i class="bi bi-display" aria-hidden="true"></i> Démo</span>
+                  </span>
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- PAUSE 12h-13h -->
+          <div class="pause-block" role="separator" aria-label="Pause déjeuner de 12h00 à 13h00">
+            <span class="pause-icon" aria-hidden="true"><i class="bi bi-egg-fried"></i></span>
+            <span class="pause-time">12h00 – 13h00</span>
+            <span class="pause-label">· Pause déjeuner (1h)</span>
+          </div>
+
+          <!-- 13h00 - 14h30 -->
+          <div class="time-block" role="region" aria-label="Créneau 13h00 - 14h30">
+            <div class="time-block-header">
+              <span class="time-slot">13h00</span>
+              <span aria-hidden="true">→</span>
+              <span class="time-slot">14h30</span>
+              <span class="time-block-title">Exercices pratiques 1 & 2 — Pipeline et inventaire disques</span>
+              <span class="time-duration">1h30</span>
+            </div>
+            <ul class="task-list" role="list" aria-label="Activités de 13h00 à 14h30">
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="2" onclick="toggleTask(this)" aria-label="Exercice 1 — Rapport de processus gourmands">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="module-label"><i class="bi bi-star-fill" aria-hidden="true"></i> Exercice 1</span>
+                    <span class="task-title">Rapport de processus gourmands</span> <br>
+                    <span class="task-desc">Get-Process · Filtrer les 10 processus avec la plus grande consommation CPU · Export CSV avec horodatage · Affichage formaté avec Format-Table</span> <br>
+                    <span class="task-tag tag-tp"><i class="bi bi-terminal" aria-hidden="true"></i> TP</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="2" onclick="toggleTask(this)" aria-label="Correction Exercice 1 et bonnes pratiques">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Correction Exercice 1 — Analyse collective du code</span> <br>
+                    <span class="task-desc">Présentation de plusieurs solutions · Identification des pièges courants · Optimisation pipeline et lisibilité</span> <br>
+                    <span class="task-tag tag-demo"><i class="bi bi-display" aria-hidden="true"></i> Démo</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="2" onclick="toggleTask(this)" aria-label="Exercice 2 — Inventaire des disques">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="module-label"><i class="bi bi-star-fill" aria-hidden="true"></i> Exercice 2</span>
+                    <span class="task-title">Inventaire des disques</span> <br>
+                    <span class="task-desc">Get-PSDrive / Get-Volume · Calculer espace libre en % · Alerte si disque &lt; 15% · Export JSON structuré avec PSCustomObject</span> <br>
+                    <span class="task-tag tag-tp"><i class="bi bi-terminal" aria-hidden="true"></i> TP</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="2" onclick="toggleTask(this)" aria-label="Correction Exercice 2 et comparaison des approches">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Correction Exercice 2 — Comparaison des approches</span> <br>
+                    <span class="task-desc">Différentes façons de calculer les pourcentages · Gestion des unités (GB, MB) · Cas des disques amovibles</span> <br>
+                    <span class="task-tag tag-demo"><i class="bi bi-display" aria-hidden="true"></i> Démo</span>
+                  </span>
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- PAUSE 14h30-14h40 -->
+          <div class="pause-block" role="separator" aria-label="Pause de 14h30 à 14h40">
+            <span class="pause-icon" aria-hidden="true"><i class="bi bi-arrow-clockwise"></i></span>
+            <span class="pause-time">14h30 – 14h40</span>
+            <span class="pause-label">· Pause courte (10 min)</span>
+          </div>
+
+          <!-- 14h40 - 15h30 -->
+          <div class="time-block" role="region" aria-label="Créneau 14h40 - 15h30">
+            <div class="time-block-header">
+              <span class="time-slot">14h40</span>
+              <span aria-hidden="true">→</span>
+              <span class="time-slot">15h30</span>
+              <span class="time-block-title">Exercice 3 — Fonction de test multi-ports</span>
+              <span class="time-duration">50 min</span>
+            </div>
+            <ul class="task-list" role="list" aria-label="Activités de 14h40 à 15h30">
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="2" onclick="toggleTask(this)" aria-label="Exercice 3 — Fonction de test multi-ports réseau">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="module-label"><i class="bi bi-star-fill" aria-hidden="true"></i> Exercice 3</span>
+                    <span class="task-title">Fonction de test multi-ports</span> <br>
+                    <span class="task-desc">Écrire une fonction Test-Ports avec paramètres Mandatory · Test-NetConnection sur ports 80, 443, 22, 3389 · Rapport d'ouverture/fermeture par hôte</span> <br>
+                    <span class="task-tag tag-tp"><i class="bi bi-terminal" aria-hidden="true"></i> TP</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="2" onclick="toggleTask(this)" aria-label="Correction Exercice 3 — Mise en avant des fonctions avancées">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Correction Exercice 3 — Fonctions avancées et try/catch</span> <br>
+                    <span class="task-desc">Importance du try/catch dans les fonctions réseau · Timeout et -InformationLevel Quiet · Pipeline-friendly functions</span> <br>
+                    <span class="task-tag tag-demo"><i class="bi bi-display" aria-hidden="true"></i> Démo</span>
+                  </span>
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- PAUSE 15h30-15h40 -->
+          <div class="pause-block" role="separator" aria-label="Pause de 15h30 à 15h40">
+            <span class="pause-icon" aria-hidden="true"><i class="bi bi-arrow-clockwise"></i></span>
+            <span class="pause-time">15h30 – 15h40</span>
+            <span class="pause-label">· Pause courte (10 min)</span>
+          </div>
+
+          <!-- 15h40 - 16h30 -->
+          <div class="time-block" role="region" aria-label="Créneau 15h40 - 16h30">
+            <div class="time-block-header">
+              <span class="time-slot">15h40</span>
+              <span aria-hidden="true">→</span>
+              <span class="time-slot">16h30</span>
+              <span class="time-block-title">Exercice 4 & bilan Jour 2</span>
+              <span class="time-duration">50 min</span>
+            </div>
+            <ul class="task-list" role="list" aria-label="Activités de 15h40 à 16h30">
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="2" onclick="toggleTask(this)" aria-label="Exercice 4 — Extraction d'erreurs journaux Windows">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="module-label"><i class="bi bi-star-fill" aria-hidden="true"></i> Exercice 4</span>
+                    <span class="task-title">Extraction d'erreurs journaux Windows</span> <br>
+                    <span class="task-desc">Get-WinEvent · Filtrer les EventID critiques des 24 dernières heures · Export CSV avec date, source et message d'erreur formatés</span> <br>
+                    <span class="task-tag tag-tp"><i class="bi bi-terminal" aria-hidden="true"></i> TP</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="2" onclick="toggleTask(this)" aria-label="Bilan Jour 2 — points clés et anticipation Jour 3">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Bilan Jour 2 — Points clés et anticipation Jour 3</span> <br>
+                    <span class="task-desc">Récapitulatif fonctions/gestion d'erreurs/exercices 1-4 · Présentation du contenu Jour 3 · Exercices libres conseillés pour la semaine</span> <br>
+                    <span class="task-tag tag-eval"><i class="bi bi-clipboard-check" aria-hidden="true"></i> Éval</span>
+                  </span>
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════
+           JOUR 3 — 22 JUIN
+      ═══════════════════════ -->
+      <section class="day-section fade-in" aria-labelledby="jour3-title" data-day="3">
+        <div class="day-header">
+          <div class="day-number" aria-hidden="true">03</div>
+          <div class="day-info">
+            <h2 class="day-date" id="jour3-title">
+              <i class="bi bi-calendar3 me-2" aria-hidden="true"></i>Lundi 22 Juin <script>document.write(new Date().getFullYear())</script>
+            </h2>
+            <p class="day-subtitle">Exercices 5 à 8 · Projet final — Analyse & développement</p>
+          </div>
+          <div class="day-progress-pill" id="day3-pill" aria-live="polite" aria-atomic="true">0 / 0</div>
+        </div>
+
+        <div class="day-body">
+          <div class="day-actions">
+            <button class="btn-check-all-day" onclick="checkAllDay(3)" aria-label="Cocher toutes les activités du jour 3">
+              <i class="bi bi-check2-all" aria-hidden="true"></i> Tout cocher
+            </button>
+            <button class="btn-reset-day" onclick="resetDay(3)" aria-label="Réinitialiser toutes les activités du jour 3">
+              <i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i> Réinitialiser
+            </button>
+          </div>
+
+          <!-- 8h45 - 10h30 -->
+          <div class="time-block" role="region" aria-label="Créneau 8h45 - 10h30">
+            <div class="time-block-header">
+              <span class="time-slot">8h45</span>
+              <span aria-hidden="true">→</span>
+              <span class="time-slot">10h30</span>
+              <span class="time-block-title">Exercices 5 & 6 — Nettoyage fichiers et services</span>
+              <span class="time-duration">1h45</span>
+            </div>
+            <ul class="task-list" role="list" aria-label="Activités de 8h45 à 10h30">
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="3" onclick="toggleTask(this)" aria-label="Rappel Jour 2 — révision rapide fonctions et try/catch">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Rappel Jour 2 — Révision rapide fonctions et try/catch</span> <br>
+                    <span class="task-desc">3 questions flash · Retour sur les difficultés de la semaine · Clarification avant la séance d'exercices intensive</span> <br>
+                    <span class="task-tag tag-eval"><i class="bi bi-clipboard-check" aria-hidden="true"></i> Éval</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="3" onclick="toggleTask(this)" aria-label="Exercice 5 — Nettoyage automatisé des fichiers temporaires">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="module-label"><i class="bi bi-star-fill" aria-hidden="true"></i> Exercice 5</span>
+                    <span class="task-title">Nettoyage automatisé des fichiers temporaires</span> <br>
+                    <span class="task-desc">Identifier les fichiers .tmp, .log anciens · Remove-Item avec -WhatIf · Mode simulation vs exécution réelle · Log des suppressions effectuées</span> <br>
+                    <span class="task-tag tag-tp"><i class="bi bi-terminal" aria-hidden="true"></i> TP</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="3" onclick="toggleTask(this)" aria-label="Correction Exercice 5">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Correction Exercice 5 — Sécurité et -WhatIf en production</span> <br>
+                    <span class="task-desc">Importance du mode simulation · Confirmation utilisateur avant suppression · Journalisation des actions avec Add-Content</span> <br>
+                    <span class="task-tag tag-demo"><i class="bi bi-display" aria-hidden="true"></i> Démo</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="3" onclick="toggleTask(this)" aria-label="Exercice 6 — Rapport de services avec try/catch">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="module-label"><i class="bi bi-star-fill" aria-hidden="true"></i> Exercice 6</span>
+                    <span class="task-title">Rapport de services avec try/catch</span> <br>
+                    <span class="task-desc">Liste de services à surveiller · Tentative de démarrage des services arrêtés · Log structuré succès/échec · Export HTML du rapport final</span> <br>
+                    <span class="task-tag tag-tp"><i class="bi bi-terminal" aria-hidden="true"></i> TP</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="3" onclick="toggleTask(this)" aria-label="Correction Exercice 6 et patterns de gestion d'erreur">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Correction Exercice 6 — Patterns de gestion d'erreur en prod</span> <br>
+                    <span class="task-desc">ErrorRecord complet ($_.Exception.Message, $_.InvocationInfo) · Retry pattern · Notification par email/log en cas d'échec critique</span> <br>
+                    <span class="task-tag tag-demo"><i class="bi bi-display" aria-hidden="true"></i> Démo</span>
+                  </span>
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- PAUSE 10h30-10h45 -->
+          <div class="pause-block" role="separator" aria-label="Pause de 10h30 à 10h45">
+            <span class="pause-icon" aria-hidden="true"><i class="bi bi-cup-hot-fill"></i></span>
+            <span class="pause-time">10h30 – 10h45</span>
+            <span class="pause-label">· Pause café (15 min)</span>
+          </div>
+
+          <!-- 10h45 - 12h00 -->
+          <div class="time-block" role="region" aria-label="Créneau 10h45 - 12h00">
+            <div class="time-block-header">
+              <span class="time-slot">10h45</span>
+              <span aria-hidden="true">→</span>
+              <span class="time-slot">12h00</span>
+              <span class="time-block-title">Exercices 7 & 8 — Onboarding utilisateur et surveillance réseau</span>
+              <span class="time-duration">1h15</span>
+            </div>
+            <ul class="task-list" role="list" aria-label="Activités de 10h45 à 12h00">
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="3" onclick="toggleTask(this)" aria-label="Exercice 7 — Onboarding utilisateur automatisé">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="module-label"><i class="bi bi-star-fill" aria-hidden="true"></i> Exercice 7</span>
+                    <span class="task-title">Intégration utilisateur automatisé</span> <br>
+                    <span class="task-desc">Créer un compte local · Créer le dossier personnel · Définir les paramètres initiaux · Générer un rapport d'onboarding en CSV</span> <br>
+                    <span class="task-tag tag-tp"><i class="bi bi-terminal" aria-hidden="true"></i> TP</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="3" onclick="toggleTask(this)" aria-label="Correction Exercice 7 — Gestion des comptes locaux Windows">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Correction Exercice 7 — Gestion des comptes Windows</span> <br>
+                    <span class="task-desc">New-LocalUser, Set-LocalUser, Add-LocalGroupMember · Droits UAC et sécurité · Vérification post-création</span> <br>
+                    <span class="task-tag tag-demo"><i class="bi bi-display" aria-hidden="true"></i> Démo</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="3" onclick="toggleTask(this)" aria-label="Exercice 8 — Surveillance réseau multi-hôtes avec export">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="module-label"><i class="bi bi-star-fill" aria-hidden="true"></i> Exercice 8</span>
+                    <span class="task-title">Surveillance réseau multi-hôtes avec export</span> <br>
+                    <span class="task-desc">Script de monitoring sur liste d'hôtes · Temps de réponse, perte de paquets · Comparaison avant/après incident · Rapport HTML avec couleurs état</span> <br>
+                    <span class="task-tag tag-tp"><i class="bi bi-terminal" aria-hidden="true"></i> TP</span>
+                  </span>
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- PAUSE 12h-13h -->
+          <div class="pause-block" role="separator" aria-label="Pause déjeuner de 12h00 à 13h00">
+            <span class="pause-icon" aria-hidden="true"><i class="bi bi-egg-fried"></i></span>
+            <span class="pause-time">12h00 – 13h00</span>
+            <span class="pause-label">· Pause déjeuner (1h)</span>
+          </div>
+
+          <!-- 13h00 - 14h30 -->
+          <div class="time-block" role="region" aria-label="Créneau 13h00 - 14h30">
+            <div class="time-block-header">
+              <span class="time-slot">13h00</span>
+              <span aria-hidden="true">→</span>
+              <span class="time-slot">14h30</span>
+              <span class="time-block-title">Module 08 — Projet final : Admin-TSSR.ps1 — Lancement</span>
+              <span class="time-duration">1h30</span>
+            </div>
+            <ul class="task-list" role="list" aria-label="Activités de 13h00 à 14h30">
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="3" onclick="toggleTask(this)" aria-label="Module 08 — Présentation et analyse du cahier des charges">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="module-label"><i class="bi bi-bookmark-fill" aria-hidden="true"></i> Module 08 — Projet</span>
+                    <span class="task-title">Présentation et analyse du cahier des charges</span> <br>
+                    <span class="task-desc">Admin-TSSR.ps1 — Outil d'administration avec menu interactif · Découverte des fonctionnalités attendues · Architecture du script</span> <br>
+                    <span class="task-tag tag-theory"><i class="bi bi-book" aria-hidden="true"></i> Théorie</span>
+                    <span class="task-tag tag-demo"><i class="bi bi-display" aria-hidden="true"></i> Démo</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="3" onclick="toggleTask(this)" aria-label="Structure du menu interactif PowerShell">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Structure du menu interactif PowerShell</span> <br>
+                    <span class="task-desc">Boucle do/while · Switch/case · Read-Host sécurisé · Gestion des entrées invalides · Sortie propre du programme</span> <br>
+                    <span class="task-tag tag-theory"><i class="bi bi-book" aria-hidden="true"></i> Théorie</span>
+                    <span class="task-tag tag-tp"><i class="bi bi-terminal" aria-hidden="true"></i> TP</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="3" onclick="toggleTask(this)" aria-label="Développement — Module Info Système et disques">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Développement — Module 1 : Info Système et disques</span> <br>
+                    <span class="task-desc">Intégrer les fonctions des exercices précédents · Affichage coloré avec Write-Host · Export automatique en CSV</span> <br>
+                    <span class="task-tag tag-projet"><i class="bi bi-code-slash" aria-hidden="true"></i> Projet</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="3" onclick="toggleTask(this)" aria-label="Développement — Module 2 : Services et processus">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Développement — Module 2 : Services et processus critiques</span> <br>
+                    <span class="task-desc">Surveillance services · Top 5 processus par CPU · Alertes visuelles en rouge pour états anormaux</span> <br>
+                    <span class="task-tag tag-projet"><i class="bi bi-code-slash" aria-hidden="true"></i> Projet</span>
+                  </span>
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- PAUSE 14h30-14h40 -->
+          <div class="pause-block" role="separator" aria-label="Pause de 14h30 à 14h40">
+            <span class="pause-icon" aria-hidden="true"><i class="bi bi-arrow-clockwise"></i></span>
+            <span class="pause-time">14h30 – 14h40</span>
+            <span class="pause-label">· Pause courte (10 min)</span>
+          </div>
+
+          <!-- 14h40 - 15h30 -->
+          <div class="time-block" role="region" aria-label="Créneau 14h40 - 15h30">
+            <div class="time-block-header">
+              <span class="time-slot">14h40</span>
+              <span aria-hidden="true">→</span>
+              <span class="time-slot">15h30</span>
+              <span class="time-block-title">Projet — Développement modules 3 & 4</span>
+              <span class="time-duration">50 min</span>
+            </div>
+            <ul class="task-list" role="list" aria-label="Activités de 14h40 à 15h30">
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="3" onclick="toggleTask(this)" aria-label="Développement — Module 3 : Diagnostic réseau intégré">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Développement — Module 3 : Diagnostic réseau intégré</span> <br>
+                    <span class="task-desc">Test-Connection multi-hôtes depuis le menu · Affichage OK/KO coloré · Export résultats horodatés</span> <br>
+                    <span class="task-tag tag-projet"><i class="bi bi-code-slash" aria-hidden="true"></i> Projet</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="3" onclick="toggleTask(this)" aria-label="Développement — Module 4 : Gestion des journaux d'événements">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Développement — Module 4 : Journaux d'événements</span> <br>
+                    <span class="task-desc">Intégration Get-WinEvent depuis le menu · Filtres rapides Erreur/Warning · Export CSV automatique avec date</span> <br>
+                    <span class="task-tag tag-projet"><i class="bi bi-code-slash" aria-hidden="true"></i> Projet</span>
+                  </span>
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- PAUSE 15h30-15h40 -->
+          <div class="pause-block" role="separator" aria-label="Pause de 15h30 à 15h40">
+            <span class="pause-icon" aria-hidden="true"><i class="bi bi-arrow-clockwise"></i></span>
+            <span class="pause-time">15h30 – 15h40</span>
+            <span class="pause-label">· Pause courte (10 min)</span>
+          </div>
+
+          <!-- 15h40 - 16h30 -->
+          <div class="time-block" role="region" aria-label="Créneau 15h40 - 16h30">
+            <div class="time-block-header">
+              <span class="time-slot">15h40</span>
+              <span aria-hidden="true">→</span>
+              <span class="time-slot">16h30</span>
+              <span class="time-block-title">Projet — Module 5 & point d'avancement collectif</span>
+              <span class="time-duration">50 min</span>
+            </div>
+            <ul class="task-list" role="list" aria-label="Activités de 15h40 à 16h30">
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="3" onclick="toggleTask(this)" aria-label="Développement — Module 5 : Gestion des utilisateurs locaux">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Développement — Module 5 : Gestion utilisateurs locaux</span> <br>
+                    <span class="task-desc">Sous-menu Créer/Lister/Désactiver un compte · Validation des entrées · Confirmation avant action critique</span> <br>
+                    <span class="task-tag tag-projet"><i class="bi bi-code-slash" aria-hidden="true"></i> Projet</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="3" onclick="toggleTask(this)" aria-label="Point d'avancement collectif et identification des blocages">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Point d'avancement collectif Jour 3</span> <br>
+                    <span class="task-desc">Chaque stagiaire présente son état d'avancement · Identification des blocages · Soutien individualisé · Objectifs pour Jour 4</span> <br>
+                    <span class="task-tag tag-eval"><i class="bi bi-clipboard-check" aria-hidden="true"></i> Éval</span>
+                  </span>
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════
+           JOUR 4 — 29 JUIN
+      ═══════════════════════ -->
+      <section class="day-section fade-in" aria-labelledby="jour4-title" data-day="4">
+        <div class="day-header">
+          <div class="day-number" aria-hidden="true">04</div>
+          <div class="day-info">
+            <h2 class="day-date" id="jour4-title">
+              <i class="bi bi-calendar3 me-2" aria-hidden="true"></i>Lundi 29 Juin <script>document.write(new Date().getFullYear())</script>
+            </h2>
+            <p class="day-subtitle">Finalisation projet · Ressources · Évaluation · Bilan de formation</p>
+          </div>
+          <div class="day-progress-pill" id="day4-pill" aria-live="polite" aria-atomic="true">0 / 0</div>
+        </div>
+
+        <div class="day-body">
+          <div class="day-actions">
+            <button class="btn-check-all-day" onclick="checkAllDay(4)" aria-label="Cocher toutes les activités du jour 4">
+              <i class="bi bi-check2-all" aria-hidden="true"></i> Tout cocher
+            </button>
+            <button class="btn-reset-day" onclick="resetDay(4)" aria-label="Réinitialiser toutes les activités du jour 4">
+              <i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i> Réinitialiser
+            </button>
+          </div>
+
+          <!-- 8h45 - 10h30 -->
+          <div class="time-block" role="region" aria-label="Créneau 8h45 - 10h30">
+            <div class="time-block-header">
+              <span class="time-slot">8h45</span>
+              <span aria-hidden="true">→</span>
+              <span class="time-slot">10h30</span>
+              <span class="time-block-title">Finalisation du projet Admin-TSSR.ps1</span>
+              <span class="time-duration">1h45</span>
+            </div>
+            <ul class="task-list" role="list" aria-label="Activités de 8h45 à 10h30">
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="4" onclick="toggleTask(this)" aria-label="Finalisation du projet — Rapport global et module de sauvegarde">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Finalisation — Module 6 : Rapport global & sauvegarde</span> <br>
+                    <span class="task-desc">Générer un rapport complet HTML/CSV depuis le menu · Archivage automatique des rapports avec date · Gestion des dossiers de sortie</span> <br>
+                    <span class="task-tag tag-projet"><i class="bi bi-code-slash" aria-hidden="true"></i> Projet</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="4" onclick="toggleTask(this)" aria-label="Tests et débogage du projet complet">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Tests et débogage — Robustesse du script complet</span> <br>
+                    <span class="task-desc">Parcours complet de tous les menus · Simulation d'erreurs · Vérification des exports · Correction des bugs identifiés</span> <br>
+                    <span class="task-tag tag-projet"><i class="bi bi-code-slash" aria-hidden="true"></i> Projet</span>
+                    <span class="task-tag tag-tp"><i class="bi bi-terminal" aria-hidden="true"></i> TP</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="4" onclick="toggleTask(this)" aria-label="Commentaires et documentation du code Admin-TSSR.ps1">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Commentaires et documentation du code</span> <br>
+                    <span class="task-desc">En-tête du script (auteur, date, version, description) · Commentaires internes · Comment-Based Help pour Get-Help</span> <br>
+                    <span class="task-tag tag-projet"><i class="bi bi-code-slash" aria-hidden="true"></i> Projet</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="4" onclick="toggleTask(this)" aria-label="Présentation du projet fini devant le groupe">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Présentation du projet fini devant le groupe</span> <br>
+                    <span class="task-desc">Chaque stagiaire présente son Admin-TSSR.ps1 · Démonstration live du menu et des fonctionnalités · Feedback collectif bienveillant</span> <br>
+                    <span class="task-tag tag-eval"><i class="bi bi-clipboard-check" aria-hidden="true"></i> Éval</span>
+                  </span>
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- PAUSE 10h30-10h45 -->
+          <div class="pause-block" role="separator" aria-label="Pause de 10h30 à 10h45">
+            <span class="pause-icon" aria-hidden="true"><i class="bi bi-cup-hot-fill"></i></span>
+            <span class="pause-time">10h30 – 10h45</span>
+            <span class="pause-label">· Pause café (15 min)</span>
+          </div>
+
+          <!-- 10h45 - 12h00 -->
+          <div class="time-block" role="region" aria-label="Créneau 10h45 - 12h00">
+            <div class="time-block-header">
+              <span class="time-slot">10h45</span>
+              <span aria-hidden="true">→</span>
+              <span class="time-slot">12h00</span>
+              <span class="time-block-title">Module 09 — Ressources, certifications & perspectives</span>
+              <span class="time-duration">1h15</span>
+            </div>
+            <ul class="task-list" role="list" aria-label="Activités de 10h45 à 12h00">
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="4" onclick="toggleTask(this)" aria-label="Module 09 — Documentation officielle Microsoft et ressources en ligne">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="module-label"><i class="bi bi-bookmark-fill" aria-hidden="true"></i> Module 09</span>
+                    <span class="task-title">Documentation officielle Microsoft et ressources en ligne</span> <br>
+                    <span class="task-desc">docs.microsoft.com/powershell · Learn Microsoft · PSGallery (modules communautaires) · Identifier les ressources de référence fiables</span> <br>
+                    <span class="task-tag tag-theory"><i class="bi bi-book" aria-hidden="true"></i> Théorie</span>
+                    <span class="task-tag tag-demo"><i class="bi bi-display" aria-hidden="true"></i> Démo</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="4" onclick="toggleTask(this)" aria-label="Certifications Microsoft — AZ-104 et MD-102">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Certifications Microsoft — AZ-104 · MD-102 · SC-300</span> <br>
+                    <span class="task-desc">Panorama des certifications associées au profil TSSR · Poids de PowerShell dans chaque certif · Conseils de préparation et parcours recommandés</span> <br>
+                    <span class="task-tag tag-theory"><i class="bi bi-book" aria-hidden="true"></i> Théorie</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="4" onclick="toggleTask(this)" aria-label="Communauté et veille technologique PowerShell">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Communauté et veille technologique</span> <br>
+                    <span class="task-desc">GitHub PowerShell · Reddit r/PowerShell · Blogs référents (Hey, Scripting Guy! etc.) · VS Code extensions recommandées · PowerShell 7 vs Windows PowerShell</span> <br>
+                    <span class="task-tag tag-theory"><i class="bi bi-book" aria-hidden="true"></i> Théorie</span>
+                    <span class="task-tag tag-demo"><i class="bi bi-display" aria-hidden="true"></i> Démo</span>
+                  </span>
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- PAUSE 12h-13h -->
+          <div class="pause-block" role="separator" aria-label="Pause déjeuner de 12h00 à 13h00">
+            <span class="pause-icon" aria-hidden="true"><i class="bi bi-egg-fried"></i></span>
+            <span class="pause-time">12h00 – 13h00</span>
+            <span class="pause-label">· Pause déjeuner (1h)</span>
+          </div>
+
+          <!-- 13h00 - 14h30 -->
+          <div class="time-block" role="region" aria-label="Créneau 13h00 - 14h30">
+            <div class="time-block-header">
+              <span class="time-slot">13h00</span>
+              <span aria-hidden="true">→</span>
+              <span class="time-slot">14h30</span>
+              <span class="time-block-title">Évaluation formative — QCM et mise en situation</span>
+              <span class="time-duration">1h30</span>
+            </div>
+            <ul class="task-list" role="list" aria-label="Activités de 13h00 à 14h30">
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="4" onclick="toggleTask(this)" aria-label="QCM de 20 questions couvrant les 4 jours de formation">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">QCM — 20 questions sur les 4 jours de formation</span> <br>
+                    <span class="task-desc">Pipeline, fonctions, gestion d'erreurs, réseau, système, projet · Durée : 30 minutes · Correction collective immédiate avec explications</span> <br>
+                    <span class="task-tag tag-eval"><i class="bi bi-clipboard-check" aria-hidden="true"></i> Éval</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="4" onclick="toggleTask(this)" aria-label="Mise en situation — scénario technicien TSSR en production">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Mise en situation — Scénario technicien TSSR en production</span> <br>
+                    <span class="task-desc">Situation réelle : diagnostic d'une machine en panne réseau · Écriture rapide d'un script de triage en 20 minutes · Présentation orale de la solution</span>
+                    <span class="task-tag tag-eval"><i class="bi bi-clipboard-check" aria-hidden="true"></i> Éval</span>
+                    <span class="task-tag tag-tp"><i class="bi bi-terminal" aria-hidden="true"></i> TP</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="4" onclick="toggleTask(this)" aria-label="Correction et retour individualisé sur les résultats">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Correction et retour individualisé sur les résultats</span> <br>
+                    <span class="task-desc">Identification des points forts et axes d'amélioration par stagiaire · Conseils de révision personnalisés · Encouragements ciblés</span> <br>
+                    <span class="task-tag tag-eval"><i class="bi bi-clipboard-check" aria-hidden="true"></i> Éval</span>
+                  </span>
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- PAUSE 14h30-14h40 -->
+          <div class="pause-block" role="separator" aria-label="Pause de 14h30 à 14h40">
+            <span class="pause-icon" aria-hidden="true"><i class="bi bi-arrow-clockwise"></i></span>
+            <span class="pause-time">14h30 – 14h40</span>
+            <span class="pause-label">· Pause courte (10 min)</span>
+          </div>
+
+          <!-- 14h40 - 15h30 -->
+          <div class="time-block" role="region" aria-label="Créneau 14h40 - 15h30">
+            <div class="time-block-header">
+              <span class="time-slot">14h40</span>
+              <span aria-hidden="true">→</span>
+              <span class="time-slot">15h30</span>
+              <span class="time-block-title">Révisions ouvertes & accompagnement individuel</span>
+              <span class="time-duration">50 min</span>
+            </div>
+            <ul class="task-list" role="list" aria-label="Activités de 14h40 à 15h30">
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="4" onclick="toggleTask(this)" aria-label="Temps libre guidé — révisions selon les besoins de chaque stagiaire">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Temps libre guidé — Révisions selon les besoins</span> <br>
+                    <span class="task-desc">Chaque stagiaire travaille sur ses points faibles identifiés · Formateur disponible pour le soutien individuel · Exercices supplémentaires pour les avancés</span> <br>
+                    <span class="task-tag tag-tp"><i class="bi bi-terminal" aria-hidden="true"></i> TP</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="4" onclick="toggleTask(this)" aria-label="Tour de la communauté — partage de scripts utiles entre stagiaires">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Partage de scripts utiles entre stagiaires</span> <br>
+                    <span class="task-desc">Chaque stagiaire partage un script qu'il a trouvé utile · Discussion sur l'adaptation possible à des cas réels · Création d'une bibliothèque commune</span> <br>
+                    <span class="task-tag tag-demo"><i class="bi bi-display" aria-hidden="true"></i> Démo</span>
+                  </span>
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- PAUSE 15h30-15h40 -->
+          <div class="pause-block" role="separator" aria-label="Pause de 15h30 à 15h40">
+            <span class="pause-icon" aria-hidden="true"><i class="bi bi-arrow-clockwise"></i></span>
+            <span class="pause-time">15h30 – 15h40</span>
+            <span class="pause-label">· Pause courte (10 min)</span>
+          </div>
+
+          <!-- 15h40 - 16h30 -->
+          <div class="time-block" role="region" aria-label="Créneau 15h40 - 16h30">
+            <div class="time-block-header">
+              <span class="time-slot">15h40</span>
+              <span aria-hidden="true">→</span>
+              <span class="time-slot">16h30</span>
+              <span class="time-block-title">Clôture de la formation — Bilan final &amp; remise des attestations</span>
+              <span class="time-duration">50 min</span>
+            </div>
+            <ul class="task-list" role="list" aria-label="Activités de 15h40 à 16h30">
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="4" onclick="toggleTask(this)" aria-label="Récapitulatif de l'ensemble du module PowerShell Intermédiaire">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Récapitulatif de l'ensemble du module</span> <br>
+                    <span class="task-desc">Synthèse visuelle des 9 modules et 8 exercices · Ce que vous savez faire maintenant que vous ne saviez pas faire il y a 4 semaines</span> <br>
+                    <span class="task-tag tag-eval"><i class="bi bi-clipboard-check" aria-hidden="true"></i> Éval</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="4" onclick="toggleTask(this)" aria-label="Questionnaire de satisfaction et remise des feuilles d'émargement">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">Questionnaire de satisfaction stagiaires</span> <br>
+                    <span class="task-desc">Évaluation à chaud du module · Feuilles d'émargement finales · Retour sur le déroulé pédagogique · Suggestions d'amélioration</span> <br>
+                    <span class="task-tag tag-eval"><i class="bi bi-clipboard-check" aria-hidden="true"></i> Éval</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="task-item" role="checkbox" aria-checked="false" data-day="4" onclick="toggleTask(this)" aria-label="Remise des attestations de formation et mot du formateur">
+                  <span class="task-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span class="task-content">
+                    <span class="task-title">🎓 Remise des attestations et mot du formateur</span> <br>
+                    <span class="task-desc">Remise individuelle des attestations de formation · Encouragements personnalisés · Conseils de poursuite · Photo de groupe souvenir (facultatif)</span> <br>
+                    <span class="task-tag tag-eval"><i class="bi bi-clipboard-check" aria-hidden="true"></i> Éval</span>
+                  </span>
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+    </div><!-- /container -->
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>
+        <strong>MODE 83</strong> — Centre de Formation Numérique · Draguignan (Var)<br>
+        Titre Professionnel <abbr title="Technicien Supérieur Systèmes et Réseaux">TSSR</abbr> · Module PowerShell Intermédiaire · Juin <script>document.write(new Date().getFullYear())</script></span><br>
+        <small>Déroulé de cours PowerShell élaboré par Jean-Claude Lugo — <a href="mailto:ljc832016@gmail.com">ljc832016@gmail.com</a></small>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="backToTop" aria-label="Retour en haut de page" title="Retour en haut">
+    <i class="bi bi-chevron-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Toast -->
+  <div class="toast-notify" id="toast" role="alert" aria-live="assertive" aria-atomic="true">
+    <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+    <span id="toastMsg">Activité cochée !</span>
+  </div>
+
+  <!-- Bootstrap 5.3.0 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz" crossorigin="anonymous"></script>
+
+
+  <script src="js/script.js"></script>
+
+  <script>
+    
+  </script>
+
+  <!-- ═══ MÉTÉO EN TEMPS RÉEL — OpenWeatherMap ═══ -->
+  <script>
+    
+  </script>
+  <!-- ═══ MÉTÉO EN TEMPS RÉEL — OpenWeatherMap ═══ -->
+
+  <!-- ═══ DATE & HEURE EN TEMPS RÉEL ═══ -->
+  <script>
+    
+  </script>
+  <!-- ═══ DATE & HEURE EN TEMPS RÉEL ═══ -->
+</body>
+</html>
